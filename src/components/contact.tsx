@@ -1,12 +1,12 @@
 "use client";
 
-import React from 'react'
-import SectionHeading from './section-heading';
-import { motion } from 'framer-motion'
-import { useSectionInView } from '@/lib/hooks/hook';
-import { SubmitBtn } from './submitButton';
-import { sendEmail } from '@/actions/sendEmail';
-import toast from 'react-hot-toast';
+import React from "react";
+import { motion } from "framer-motion";
+import { FaWhatsapp } from "react-icons/fa";
+import SectionHeading from "./section-heading";
+import { useSectionInView } from "@/lib/hooks/hook";
+
+const whatsappUrl = "https://wa.me/5551990140347?text=Ol%C3%A1%2C%20Jo%C3%A3o.%20%0ATudo%20bem%3F";
 
 export const Contact = () => {
     const { ref } = useSectionInView("Contact");
@@ -16,60 +16,26 @@ export const Contact = () => {
             id="contact"
             ref={ref}
             className="mb-20 sm:mb-28 w-[min(100%,38rem)] text-center"
-            initial={{
-                opacity: 0,
-            }}
-            whileInView={{
-                opacity: 1,
-            }}
-            transition={{
-                duration: 1,
-            }}
-            viewport={{
-                once: true,
-            }}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            transition={{ duration: 1 }}
+            viewport={{ once: true }}
         >
             <SectionHeading>Contato</SectionHeading>
 
             <p className="text-gray-700 -mt-6 dark:text-white/80">
-                Fale comigo diretamente pelo{" "}
-                <a className="underline" href="https://wa.me/5551990140347?text=Ol%C3%A1%2C%20Jo%C3%A3o.%20%0ATudo%20bem%3F" target="_blank" rel="noopener noreferrer">
-                    WhatsApp
-                </a>{" "}
-               ou por <a className="underline" href="mailto:gabrielpovoa.f@gmail.com">e-mail</a>.
-
+                Quer conversar sobre uma vaga ou um projeto? Me chame no WhatsApp.
             </p>
 
-            <form
-                className="mt-10 hidden flex-col dark:text-black"
-                action={async (formData) => {
-                    const { data, error } = await sendEmail(formData);
-
-                    if (error) {
-                        toast.error(error);
-                        return;
-                    }
-
-                    toast.success("Mensagem enviada com sucesso!");
-                }}
+            <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mx-auto mt-8 flex w-fit items-center gap-2 rounded-full bg-gray-900 px-7 py-3 text-white outline-none transition hover:scale-110 hover:bg-gray-950 focus:scale-110 active:scale-105 dark:bg-white/10"
             >
-                <input
-                    className="h-14 px-4 rounded-lg borderBlack dark:bg-white dark:bg-opacity-80 dark:focus:bg-opacity-100 transition-all dark:outline-none"
-                    name="senderEmail"
-                    type="email"
-                    required
-                    maxLength={500}
-                    placeholder="Seu e-mail"
-                />
-                <textarea
-                    className="h-52 my-3 rounded-lg borderBlack p-4 dark:bg-white dark:bg-opacity-80 dark:focus:bg-opacity-100 transition-all dark:outline-none"
-                    name="message"
-                    placeholder="Sua mensagem"
-                    required
-                    maxLength={5000}
-                />
-                <SubmitBtn />
-            </form>
+                <FaWhatsapp className="text-xl" />
+                Conversar no WhatsApp
+            </a>
         </motion.section>
     );
-}
+};

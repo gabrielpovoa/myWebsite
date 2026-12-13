@@ -6,7 +6,6 @@ import { Analytics } from "@vercel/analytics/react"
 import { Header } from "@/components/header";
 import { ActiveSectionContextProvider } from "@/contexts/active-section-context";
 import { Footer } from "@/components/footer";
-import { Toaster } from "react-hot-toast";
 import { ThemeSwitch } from "@/components/theme-switch";
 import ThemeContextProvider from "@/contexts/theme-context";
 
@@ -37,7 +36,6 @@ export default function RootLayout({
             <Header />
             {children}
             <Footer />
-            <Toaster position="top-right" />
           </ActiveSectionContextProvider>
           <ThemeSwitch />
         </ThemeContextProvider>

@@ -10,8 +10,8 @@ export const Footer = () => {
       </small>
       <p className="text-xs">
         <span className="font-semibold">Sobre este site:</span> feito com
-        React e Next.js (App Router e Server Actions), TypeScript, Tailwind CSS,
-        Framer Motion, React Email e Resend, hospedado na Vercel.
+        React e Next.js (App Router), TypeScript, Tailwind CSS e Framer Motion,
+        hospedado na Vercel.
       </p>
     </footer>
   )
