@@ -118,12 +118,12 @@ export const projectsData = [
     title: "SwiftlyPark",
     url: "https://github.com/gabrielpovoa/swiftlypark/",
     problem:
-      "Sistema de gestão de estacionamento: controle de vagas (carros, motos, caminhões e apps), entradas, saídas e faturamento, com usuários de perfis diferentes.",
+      "SaaS multiempresa de gestão de estacionamentos: vagas (carros, motos, caminhões e apps), check-in e checkout, mensalistas e BI financeiro, com isolamento total entre empresas.",
     decisions: [
-      "Controle de acesso por permissões (RBAC) e trilha de auditoria em MySQL, que registra quem alterou o quê, com valores antigos e novos e um ID por requisição.",
-      "Recuperação de senha por código OTP guardado como hash, com expiração e limite de tentativas, além de prepared statements e tokens CSRF nos formulários.",
+      "Controle de acesso por permissões (RBAC) e trilha de auditoria em MySQL. O suporte só entra no ambiente de um cliente informando o motivo, com prazo de expiração validado a cada requisição e tudo auditado.",
+      "Proteção CSRF central no roteador, prepared statements com teste que barra SQL interpolado, e fila de jobs para e-mails (tickets, recibos, senhas) com retry, idempotência e payload criptografado.",
     ],
-    tags: ["PHP 8", "MVC", "MySQL", "Composer", "Docker"],
+    tags: ["PHP 8", "MVC", "MySQL", "Docker", "GitHub Actions"],
     imageUrl: swiftlypark,
   },
   {
