@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# João Póvoa: Portfolio
 
-## Getting Started
+Personal portfolio of João Póvoa, a back-end PHP developer. It presents my background, selected projects, skills, work experience and a WhatsApp contact link. The site content is in Brazilian Portuguese.
 
-First, run the development server:
+🔗 **Live site:** [my-website-alpha-beryl.vercel.app](https://my-website-alpha-beryl.vercel.app)
+
+## Tech stack
+
+- [Next.js 14](https://nextjs.org) (App Router, statically rendered)
+- React 18 + TypeScript
+- Tailwind CSS
+- Framer Motion (animations) and react-vertical-timeline-component (experience timeline)
+- Vercel (hosting, preview deployments and analytics)
+- GitHub Actions (lint, type check and build on every push and pull request)
+
+## Getting started
+
+Requirements: Node.js 22.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/gabrielpovoa/myWebsite.git
+cd myWebsite
+npm ci
+npm run dev      # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Other scripts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint     # ESLint (next/core-web-vitals)
+npm run build    # production build
+npm start        # serve the production build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+No environment variables are required.
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/            # root layout (metadata, fonts, providers) and the home page
+├── components/     # one component per section: intro, about, projects, skill,
+│                   # experience, contact, plus header, footer and theme switch
+├── contexts/       # active section (header highlight) and light/dark theme
+├── lib/
+│   ├── data.ts     # all site content: nav links, experience, projects, skills
+│   └── hooks/      # useSectionInView, which syncs the header with scrolling
+└── type/           # shared TypeScript types
+public/             # profile photo, project screenshots and CV.pdf
+.github/workflows/  # CI pipeline
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To update texts, projects or experience, edit `src/lib/data.ts`. The downloadable résumé is `public/CV.pdf`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Deployment
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Vercel deploys automatically: every pull request gets a preview URL, and merges into `main` go to production. Check that the CI workflow passed on the pull request before merging.

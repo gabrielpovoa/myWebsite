@@ -36,7 +36,7 @@ export const Intro = () => {
                     >
                         <Image
                             src={myself}
-                            alt='João Gabriel, portfolio owner, smiling, with a green sweter'
+                            alt='Foto de João Póvoa, de barba e camiseta cinza'
                             width="192"
                             height="192"
                             quality="95"
@@ -58,7 +58,7 @@ export const Intro = () => {
                     >
                         <Image
                             src={bune}
-                            alt='Sigilo 26'
+                            alt='Selo circular preto e branco com o sigilo de Bune'
                             width="192"
                             height="192"
                             quality="95"
@@ -69,21 +69,17 @@ export const Intro = () => {
             </div>
 
 
-            <motion.h1
-                className="mb-10 mt-4 px-4 text-2xl font-medium !leading-[1.5] sm:text-4xl"
+            <motion.div
+                className="mb-10 mt-4 px-4"
                 initial={{ opacity: 0, y: 100 }}
                 animate={{ opacity: 1, y: 0 }}
             >
-                <span className="font-bold">Hello, I'm João.</span> I'm a{" "}
-                <span className="font-bold">front-end & DevOps engineer</span> with{" "}
-                <span className="font-bold">3 years</span> of experience. I enjoy building{" "}
-                <span className="italic">modern web interfaces</span> and{" "}
-                <span className="italic">containerized applications</span>. My focus is on{" "}
-                <span className="underline">
-                    Next.js and Docker
-                </span>.
-
-            </motion.h1>
+                <p className="text-lg font-medium text-gray-700 dark:text-white/70">Olá, eu sou o João Póvoa.</p>
+                <h1 className="mt-2 text-3xl font-bold !leading-[1.2] sm:text-5xl">Desenvolvedor Back-end PHP</h1>
+                <p className="mx-auto mt-4 max-w-[38rem] text-lg !leading-[1.6] text-gray-700 sm:text-xl dark:text-white/80">
+                    Construo sistemas web seguros e bem modelados, com experiência em SaaS de compliance e proteção de dados.
+                </p>
+            </motion.div>
 
             <motion.div
                 className="flex flex-col sm:flex-row items-center justify-center gap-2 px-4 text-lg font-medium"
@@ -101,7 +97,7 @@ export const Intro = () => {
                         setTimeOfLastClick(Date.now());
                     }}
                 >
-                    Contact me here{" "}
+                    Fale comigo{" "}
                     <BsArrowRight className="opacity-70 group-hover:translate-x-1 transition" />
                 </Link>
 
@@ -110,7 +106,7 @@ export const Intro = () => {
                     href="/CV.pdf"
                     download
                 >
-                    Download CV{" "}
+                    Baixar CV{" "}
                     <HiDownload className="opacity-60 group-hover:translate-y-1 transition" />
                 </a>
 
@@ -118,6 +114,8 @@ export const Intro = () => {
                     className="bg-white p-4 text-gray-700 hover:text-gray-950 flex items-center gap-2 rounded-full focus:scale-[1.15] hover:scale-[1.15] active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
                     href="https://www.linkedin.com/in/gabriel-limapovoa/"
                     target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn de João Póvoa (abre em nova aba)"
                 >
                     <BsLinkedin />
                 </a>
@@ -126,6 +124,8 @@ export const Intro = () => {
                     className="bg-white p-4 text-gray-700 flex items-center gap-2 text-[1.35rem] rounded-full focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack dark:bg-white/10 dark:text-white/60"
                     href="https://github.com/gabrielpovoa"
                     target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub de João Póvoa (abre em nova aba)"
                 >
                     <FaGithubSquare />
                 </a>

@@ -16,29 +16,26 @@ export const About = () => {
             transition={{ delay: 0.175 }}
             id="about"
         >
-            <SectionHeading>About me</SectionHeading>
-            <p className="mb-3"> After deciding that I couldn’t be a{" "}
-                <span className="font-medium">Military</span>,
-                I decided to learn programming.
-                I enrolled in some edX coding bootcamp and I got introduced to{" "}
-                <span className="font-medium">front-end development</span>.{" "}
-                In the beginning, it was really hard, and I didn't know the best path for me.{" "}
-                <span className="font-medium">That's when I enrolled in a course and the university.</span>.{" "}
-                <span className="italic">My favorite part of programming</span> is the problem-solving aspect.
-                I <span className="underline">love</span> the feeling of finally figuring out a solution to a problem.
-                My core stack is{" "}
-                <span className="font-medium"> React, React Native Next.js, and PHP</span> .
-                I am also familiar with TypeScript and Wordpress.
-                I am always looking to learn new technologies.
-                I am currently looking for a{" "}
-                <span className="font-medium">full-time position</span> as a software web developer. </p>
-
+            <SectionHeading>Sobre mim</SectionHeading>
+            <p className="mb-3">
+                Sou <span className="font-medium">desenvolvedor back-end</span>, formado em Análise e Desenvolvimento de
+                Sistemas pela UniRitter/FAPA. Trabalhei como desenvolvedor PHP e front-end em sistemas web, sites
+                WordPress e aplicações em React e Next.js. Também atuei em suporte técnico e infraestrutura, e essa
+                experiência me ensinou a investigar problemas a fundo e a enxergar o software do ponto de vista de quem o usa.
+            </p>
+            <p className="mb-3">
+                Hoje atuo no suporte de um SaaS de canal de denúncias e compliance na{" "}
+                <span className="font-medium">Contato Seguro (Starian)</span>. Investigo bugs a partir de logs e das
+                regras de negócio, simulo o ambiente do cliente para reproduzir e isolar a causa, e entrego ao time de
+                desenvolvimento um diagnóstico claro. Também participo de reuniões com clientes e conduzo treinamentos
+                sobre a plataforma. Esse trabalho me deu uma base sólida em{" "}
+                <span className="font-medium">proteção de dados, controle de acesso e auditoria</span>, que levo para o código.
+            </p>
             <p>
-                <span className="italic">When I'm not coding</span>, I enjoy watching
-                movies, go to the beach, and drive. I also adore{" "}
-                <span className="font-medium">learning new languges</span>. I am currently
-                learning {" "}
-                <span className="font-medium">French, Russian</span> and of course, improving my English
+                Atualmente aprofundo modelagem de banco de dados, segurança em aplicações web (OWASP Top 10) e
+                arquitetura de software, inclusive Spec-Driven Development. Busco uma oportunidade como{" "}
+                <span className="font-medium">desenvolvedor back-end PHP</span>, de preferência em produtos que lidem
+                com dados sensíveis, compliance ou regulação.
             </p>
         </motion.section>
     )

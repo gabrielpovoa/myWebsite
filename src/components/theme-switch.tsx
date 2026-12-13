@@ -15,6 +15,7 @@ export const ThemeSwitch = () => {
         bg-opacity-80 backdrop-blur-[0.5rem] border border-white 
         border-opacity-40 hover:scale-[1.15] active:scale-105 transition-all dark:bg-gray-950'
             onClick={toggleTheme}
+            aria-label={theme === 'light' ? 'Ativar tema escuro' : 'Ativar tema claro'}
         >
             {theme === 'light' ? <BsSun /> : <BsMoon />}
         </button>
