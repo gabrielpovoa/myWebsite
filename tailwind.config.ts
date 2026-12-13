@@ -2,24 +2,30 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  darkMode: "class",
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      fontFamily: {
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
-      colors:{
-        'preRed' : '#456990',
-        'preBlue': '#E4FDE1',
-      }
+      colors: {
+        // PHP-inspired accent
+        accent: {
+          50: "#f1f1fb",
+          100: "#e2e3f6",
+          300: "#a9abe0",
+          400: "#8d90d4",
+          500: "#777bb4",
+          600: "#5f63a0",
+          700: "#4c4f84",
+        },
+      },
     },
   },
   plugins: [],
-  darkMode: "class",
 };
 export default config;

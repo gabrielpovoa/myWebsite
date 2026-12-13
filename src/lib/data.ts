@@ -152,15 +152,8 @@ export const projectsData = [
   },
 ] as const;
 
-export const skillsData = [
-  "PHP",
-  "MySQL",
-  "Node.js",
-  "TypeScript",
-  "React",
-  "Next.js",
-  "Tailwind CSS",
-  "Docker",
-  "Linux",
-  "Git",
+export const skillGroups = [
+  { title: "Back-end", skills: ["PHP", "MySQL", "Node.js"] },
+  { title: "Front-end", skills: ["TypeScript", "React", "Next.js", "Tailwind CSS"] },
+  { title: "Infra e ferramentas", skills: ["Docker", "Linux", "Git"] },
 ] as const;
