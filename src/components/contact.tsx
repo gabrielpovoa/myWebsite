@@ -33,7 +33,7 @@ export const Contact = () => {
 
             <p className="text-gray-700 -mt-6 dark:text-white/80">
                 Fale comigo diretamente pelo{" "}
-                <a className="underline" href="https://wa.me/5551990140347?text=Ol%C3%A1%2C%20Jo%C3%A3o.%20%0ATudo%20bem%3F" target='_blank'>
+                <a className="underline" href="https://wa.me/5551990140347?text=Ol%C3%A1%2C%20Jo%C3%A3o.%20%0ATudo%20bem%3F" target="_blank" rel="noopener noreferrer">
                     WhatsApp
                 </a>{" "}
                ou por <a className="underline" href="mailto:gabrielpovoa.f@gmail.com">e-mail</a>.
