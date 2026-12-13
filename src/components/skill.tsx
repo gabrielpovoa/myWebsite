@@ -2,51 +2,34 @@
 
 import React from "react";
 import SectionHeading from "./section-heading";
-import { skillsData } from "@/lib/data";
-import { motion } from "framer-motion";
+import { Reveal } from "./reveal";
+import { skillGroups } from "@/lib/data";
 import { useSectionInView } from "@/lib/hooks/hook";
 
-const fadeInAnimationVariants = {
-  initial: {
-    opacity: 0,
-    y: 100,
-  },
-  animate: (index: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      delay: 0.05 * index,
-    },
-  }),
-};
-
-export const Skill = () =>{
-  const { ref } = useSectionInView("Skills", 0.5);
+export const Skill = () => {
+  const { ref } = useSectionInView("Skills");
 
   return (
-    <section
-    ref={ref}
-      id="skills"
-      className="mb-28 max-w-[53rem] scroll-mt-28 text-center sm:mb-40"
-    >
-      <SectionHeading>Habilidades</SectionHeading>
-      <ul className="flex flex-wrap justify-center gap-2 text-lg text-gray-800">
-        {skillsData.map((skill, index) => (
-          <motion.li
-            className="bg-white borderBlack rounded-xl px-5 py-3 dark:bg-white/10 dark:text-white/80"
-            key={index}
-            variants={fadeInAnimationVariants}
-            initial="initial"
-            whileInView="animate"
-            viewport={{
-              once: true,
-            }}
-            custom={index}
-          >
-            {skill}
-          </motion.li>
+    <section id="skills" ref={ref} className="container-page py-24">
+      <SectionHeading index="03">Habilidades</SectionHeading>
+
+      <div className="grid gap-6 md:grid-cols-3">
+        {skillGroups.map((group) => (
+          <Reveal key={group.title} className="card p-6">
+            <h3 className="font-mono text-xs uppercase tracking-wider text-zinc-500">{group.title}</h3>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {group.skills.map((skill) => (
+                <li
+                  key={skill}
+                  className="rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-sm font-medium text-zinc-800 dark:border-white/10 dark:bg-white/5 dark:text-zinc-200"
+                >
+                  {skill}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
         ))}
-      </ul>
+      </div>
     </section>
   );
-}
+};

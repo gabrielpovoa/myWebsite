@@ -9,7 +9,7 @@ Personal portfolio of João Póvoa, a back-end PHP developer. It presents my bac
 - [Next.js 14](https://nextjs.org) (App Router, statically rendered)
 - React 18 + TypeScript
 - Tailwind CSS
-- Framer Motion (animations) and react-vertical-timeline-component (experience timeline)
+- CSS scroll-driven animations (no animation library)
 - Vercel (hosting, preview deployments and analytics)
 - GitHub Actions (lint, type check and build on every push and pull request)
 
@@ -40,7 +40,7 @@ No environment variables are required.
 src/
 ├── app/            # root layout (metadata, fonts, providers) and the home page
 ├── components/     # one component per section: intro, about, projects, skill,
-│                   # experience, contact, plus header, footer and theme switch
+│                   # experience, contact, plus header, footer, theme toggle and reveal
 ├── contexts/       # active section (header highlight) and light/dark theme
 ├── lib/
 │   ├── data.ts     # all site content: nav links, experience, projects, skills
