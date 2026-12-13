@@ -40,7 +40,7 @@ export const Header = () => {
                                     setTimeOfLastClick(Date.now());
                                 }}
                             >
-                                {link.name}
+                                {link.label}
 
                                 {link.name === activeSection && (
                                     <motion.span
