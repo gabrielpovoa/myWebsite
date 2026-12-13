@@ -15,7 +15,7 @@ Personal portfolio of João Póvoa, a back-end PHP developer. It presents my bac
 
 ## Getting started
 
-Requirements: Node.js 20 or later.
+Requirements: Node.js 22.
 
 ```bash
 git clone https://github.com/gabrielpovoa/myWebsite.git
